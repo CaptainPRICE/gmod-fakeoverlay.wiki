@@ -30,12 +30,12 @@ end
 ## Serverside
 |              Event Name              |                                                                   Arguments                                                                   |
 |:------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------:|
-| CaptainPRICE.FakeOverlay.OnBadNetMsg | ply: The player who sent net message.                                                                                                         |
-| CaptainPRICE.FakeOverlay.OnClose     | clickedWhat: true if victim have pressed 'x' sign; false if 'Close' button was pressed instead. ply: The player that closed the fake overlay. |
-| CaptainPRICE.FakeOverlay.OnShown     | message: The message that is shown on the fake overlay. ply: The player that received the fake overlay.                                       |
+| `CaptainPRICE.FakeOverlay.OnBadNetMsg` | `ply`: The player who sent net message.                                                                                                         |
+| `CaptainPRICE.FakeOverlay.OnClose`     | `clickedWhat`: true if victim have pressed 'x' sign; false if 'Close' button was pressed instead. ply: The player that closed the fake overlay. |
+| `CaptainPRICE.FakeOverlay.OnShown`     | `message`: The message that is shown on the fake overlay. ply: The player that received the fake overlay.                                       |
 
 ## Clientside
 |            Event Name            |                                            Arguments                                            |
 |:--------------------------------:|:-----------------------------------------------------------------------------------------------:|
-| CaptainPRICE.FakeOverlay.OnClose | clickedWhat: true if victim have pressed 'x' sign; false if 'Close' button was pressed instead. |
-| CaptainPRICE.FakeOverlay.OnShown | message: The message that is shown on the fake overlay.                                         |
+| `CaptainPRICE.FakeOverlay.OnClose` | `clickedWhat`: true if victim have pressed 'x' sign; false if 'Close' button was pressed instead. |
+| `CaptainPRICE.FakeOverlay.OnShown` | `message`: The message that is shown on the fake overlay.                                         |
