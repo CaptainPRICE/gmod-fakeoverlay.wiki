@@ -39,3 +39,11 @@ end
 |:--------------------------------:|:-----------------------------------------------------------------------------------------------:|
 | `CaptainPRICE.FakeOverlay.OnClose` | `clickedWhat`: true if victim have pressed 'x' sign; false if 'Close' button was pressed instead. |
 | `CaptainPRICE.FakeOverlay.OnShown` | `message`: The message that is shown on the fake overlay.                                         |
+
+# Available Functions
+## Serverside
+|              Function              |                                                  Arguments                                                 |                                Description                               |                                  Example                                  |
+|:----------------------------------:|:----------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------:|:-------------------------------------------------------------------------:|
+| `Player.GetLastFakeOverlayMessage` |                                                                                                            | Returns last message that has been shown on player's fake overlay.       | `player.GetAll()[1]:GetLastFakeOverlayMessage()`                          |
+| `Player.HasFakeOverlayScreen`      |                                                                                                            | Returns true if player has fake overlay on the screen; otherwise, false. | `player.GetAll()[1]:HasFakeOverlayScreen()`                               |
+| `Player.ShowFakeOverlayScreen`     | `invoker`: The player who invoked the command.<br> `message`: The message to be shown on the fake overlay. | Sends the fake overlay with custom message to the victim's screen.       | `player.GetAll()[1]:ShowFakeOverlayScreen(NULL, 'You have been banned.')` |
