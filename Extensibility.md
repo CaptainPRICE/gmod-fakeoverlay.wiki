@@ -1,4 +1,18 @@
-# Example code
+# Available Hooks
+## Serverside
+|              Event Name              |                                                                   Arguments                                                                   |
+|:------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------:|
+| `CaptainPRICE.FakeOverlay.OnBadNetMsg` | `ply`: The player who sent net message.                                                                                                         |
+| `CaptainPRICE.FakeOverlay.OnClose`     | `clickedWhat`: true if victim have pressed 'x' sign; false if 'Close' button was pressed instead.<br>`ply`: The player that closed the fake overlay. |
+| `CaptainPRICE.FakeOverlay.OnShown`     | `message`: The message that is shown on the fake overlay.<br>`ply`: The player that received the fake overlay.                                       |
+
+## Clientside
+|            Event Name            |                                            Arguments                                            |
+|:--------------------------------:|:-----------------------------------------------------------------------------------------------:|
+| `CaptainPRICE.FakeOverlay.OnClose` | `clickedWhat`: true if victim have pressed 'x' sign; false if 'Close' button was pressed instead. |
+| `CaptainPRICE.FakeOverlay.OnShown` | `message`: The message that is shown on the fake overlay.                                         |
+
+# Hooks - Example Code
 ```
 -- Hook Examples (for 3rd party addons/code):
 if SERVER then
@@ -25,20 +39,6 @@ elseif CLIENT then
 	end)
 end
 ```
-
-# Available Hooks
-## Serverside
-|              Event Name              |                                                                   Arguments                                                                   |
-|:------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------:|
-| `CaptainPRICE.FakeOverlay.OnBadNetMsg` | `ply`: The player who sent net message.                                                                                                         |
-| `CaptainPRICE.FakeOverlay.OnClose`     | `clickedWhat`: true if victim have pressed 'x' sign; false if 'Close' button was pressed instead.<br>`ply`: The player that closed the fake overlay. |
-| `CaptainPRICE.FakeOverlay.OnShown`     | `message`: The message that is shown on the fake overlay.<br>`ply`: The player that received the fake overlay.                                       |
-
-## Clientside
-|            Event Name            |                                            Arguments                                            |
-|:--------------------------------:|:-----------------------------------------------------------------------------------------------:|
-| `CaptainPRICE.FakeOverlay.OnClose` | `clickedWhat`: true if victim have pressed 'x' sign; false if 'Close' button was pressed instead. |
-| `CaptainPRICE.FakeOverlay.OnShown` | `message`: The message that is shown on the fake overlay.                                         |
 
 # Available Functions
 ## Serverside
