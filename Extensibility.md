@@ -1,6 +1,6 @@
 # Example code
 ```
--- Hook Examples (for 3rd party addons):
+-- Hook Examples (for 3rd party addons/code):
 if SERVER then
 	-- Serverside Hooks
 	hook.Add('CaptainPRICE.FakeOverlay.OnClose', 'Teleport victim when they close fake overlay', function(clickedWhat, ply)
@@ -11,7 +11,7 @@ if SERVER then
 		PrintMessage(HUD_PRINTCENTER, ply:Nick() .. ' has received fake overlay (' .. message .. ').')
 	end)
 
-	hook.Add('CaptainPRICE.FakeOverlay.BadUser', 'Log bad Net requests of fake overlay', function(ply)
+	hook.Add('CaptainPRICE.FakeOverlay.OnBadNetMsg', 'Log bad Net requests of fake overlay', function(ply)
 		ErrorNoHalt('FakeOverlay: Detected bad (request) network from ' .. ply:SteamID() .. ' player!\n')
 	end)
 elseif CLIENT then
@@ -25,3 +25,17 @@ elseif CLIENT then
 	end)
 end
 ```
+
+# Available Hooks
+## Serverside
+|              Event Name              |                                                                   Arguments                                                                   |
+|:------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------:|
+| CaptainPRICE.FakeOverlay.OnBadNetMsg | ply: The player who sent net message.                                                                                                         |
+| CaptainPRICE.FakeOverlay.OnClose     | clickedWhat: true if victim have pressed 'x' sign; false if 'Close' button was pressed instead. ply: The player that closed the fake overlay. |
+| CaptainPRICE.FakeOverlay.OnShown     | message: The message that is shown on the fake overlay. ply: The player that received the fake overlay.                                       |
+
+## Clientside
+|            Event Name            |                                            Arguments                                            |
+|:--------------------------------:|:-----------------------------------------------------------------------------------------------:|
+| CaptainPRICE.FakeOverlay.OnClose | clickedWhat: true if victim have pressed 'x' sign; false if 'Close' button was pressed instead. |
+| CaptainPRICE.FakeOverlay.OnShown | message: The message that is shown on the fake overlay.                                         |
